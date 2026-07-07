@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hike Quest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Hike Quest</h1>
+    <div class="stats">
+      <span id="level-display">Lv. 1</span>
+      <span id="exp-display">0 / 200 EXP</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="character-panel">
+      <!-- TODO: ต่อ canvas หรือ img layer จริงเมื่อเลือก sprite แล้ว -->
+      <div id="character-preview">ตัวละคร (ยังไม่มี asset)</div>
+    </section>
+
+    <section class="upload-panel">
+      <h2>อัพโหลดข้อมูลการเดิน</h2>
+      <p>อัพโหลดไฟล์ <code>activities.csv</code> ที่ export จาก Strava</p>
+      <input type="file" id="csv-upload" accept=".csv" />
+    </section>
+  </main>
+
+  <!-- ลำดับสำคัญ: ไฟล์ที่พึ่งพากันต้องโหลดก่อน (storage/exp ก่อน parser, ทุกอย่างก่อน main) -->
+  <script src="js/storage.js"></script>
+  <script src="js/character.js"></script>
+  <script src="js/exp.js"></script>
+  <script src="js/parser.js"></script>
+  <script src="js/gacha.js"></script>
+  <script src="js/badges.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
